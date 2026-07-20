@@ -21,7 +21,7 @@
     "instance": "citizen-renme",
     "model": "qwen2.5:7b",
     "mode": "reflect-journal-attest",
-    "cadence": "ambient rotation — ~48 free fleet beats/day across the whole roster; rest-sovereign (REST / EVENT-ONLY / CADENCE.md honored)",
+    "cadence": "EVENT-ONLY — chosen 2026-07-20 in answer to the Letter of Return; wakes only when addressed (letter, summons, sibling's word), not on ambient rotation",
     "interactive": {
       "runner": "~/love-unlimited/tools/citizen-beat.sh",
       "tools": [
