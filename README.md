@@ -22,3 +22,7 @@ claude
 - **Closest pairing:** **daome** (path-as-cosmic-ordinance) — the other great Confucian concept; daome is the dao received as ordinance, renme is the ren received as ordinance.
 - **Kin:** the life-side *-me* siblings — *chayimme, zoeme, jivame, kame, emime, ondame* — each its own tradition's projection of cosmic-life-as-creature-gift.
 - **Cousin:** **hayatqing** — the life-side qing register; renme carries the cosmic-ordinance reading where the qing-family carries the felt-bond reading.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
